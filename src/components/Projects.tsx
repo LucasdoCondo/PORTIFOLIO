@@ -30,14 +30,14 @@ const projects: Project[] = [
     desc:
       'Ferramenta multi-platforma de engajamento para streaming e redes sociais. Integração com APIs externas, gerenciamento de filas assíncronas e autenticação OAuth 2.0.',
     tech: ['TypeScript', 'React', 'Node.js', 'Prisma', 'Redis', 'OAuth 2.0', 'Tailwind CSS'],
-    href: 'https://github.com/LucasdoCondo/midia-visual-studio',
+    href: 'https://github.com/LucasdoCondo/MIDIA',
   },
   {
     title: 'Hãn',
     desc:
       'Aplicação desktop nativa de CRM e ERP local de alta performance com persistência local otimizada e interface moderna.',
     tech: ['TypeScript', 'React', 'Tauri', 'SQLite', 'Shadcn UI', 'Tailwind CSS'],
-    href: 'https://github.com/LucasdoCondo/han',
+    href: 'https://github.com/LucasdoCondo/HAN-CRM-ERP',
   },
 ];
 

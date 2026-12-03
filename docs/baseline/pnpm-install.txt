@@ -1,0 +1,52 @@
+﻿Progress: resolved 0, reused 1, downloaded 0, added 0
+[WARN] deprecated eslint@8.57.1. 10.16.0 is not deprecated, outside the range you declared.
+Update available! 12.18.0 → 12.26.0.
+Changelog: https://pnpm.io/v/12.26.0
+To update, run: Invoke-WebRequest https://get.pnpm.io/install.ps1 -UseBasicParsing | Invoke-Expression
+Downloading react-icons@5.7.0: 0.00 B/22.76 MB
+Progress: resolved 0, reused 123, downloaded 3, added 0
+Progress: resolved 0, reused 219, downloaded 4, added 0
+Downloading next@14.2.35: 0.00 B/20.82 MB
+Progress: resolved 0, reused 316, downloaded 7, added 0
+Downloading @next/swc-win32-x64-msvc@14.2.33: 0.00 B/41.49 MB
+[WARN] 6 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@10.3.10, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: C:\Users\Administrador\AppData\Local\pnpm\store\v11
+  Virtual store is at:             node_modules/.pnpm
+Downloading @next/swc-win32-x64-msvc@14.2.33: 41.49 MB/41.49 MB, done
+Progress: resolved 0, reused 328, downloaded 21, added 0
+Progress: resolved 105, reused 329, downloaded 23, added 102
+Progress: resolved 153, reused 329, downloaded 24, added 149
+Progress: resolved 280, reused 329, downloaded 24, added 277
+Progress: resolved 341, reused 329, downloaded 24, added 341
+Progress: resolved 371, reused 329, downloaded 25, added 353
+Progress: resolved 371, reused 329, downloaded 27, added 355
+Progress: resolved 371, reused 329, downloaded 29, added 357
+Progress: resolved 371, reused 329, downloaded 32, added 361
+Progress: resolved 371, reused 329, downloaded 34, added 362
+Progress: resolved 371, reused 329, downloaded 35, added 363
+Downloading react-icons@5.7.0: 22.76 MB/22.76 MB, done
+Downloading next@14.2.35: 20.82 MB/20.82 MB, done
+Progress: resolved 371, reused 329, downloaded 42, added 371
+Packages: +371
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 371, reused 329, downloaded 42, added 371, done
+
+dependencies:
++ autoprefixer 10.7.1
++ next 14.2.35
++ postcss 8.5.34
++ react 18.3.1
++ react-dom 18.3.1
++ react-icons 5.7.0
++ tailwindcss 3.4.19
+
+devDependencies:
++ @types/node 20.19.43
++ @types/react 18.3.32
++ @types/react-dom 18.3.7
++ eslint 8.57.1
++ eslint-config-next 14.2.4
++ typescript 5.9.3
+
+Done in 1m 6.8s using pnpm v12.18.0
