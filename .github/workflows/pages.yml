@@ -38,7 +38,7 @@ jobs:
 
       - name: Build for GitHub Pages (static export)
         run: |
-          # Temporarily switch output to export for static hosting
+          # Switch output to export for static hosting
           node -e "
             const fs = require('fs');
             const config = fs.readFileSync('next.config.js', 'utf8');
