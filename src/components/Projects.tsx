@@ -23,7 +23,7 @@ const projects: Project[] = [
     desc:
       'Plataforma SaaS B2B multi-tenant de gestão financeira e empresarial. Gestão de fluxo de caixa, relatórios e automação de e-mails transacionais.',
     tech: ['TypeScript', 'React', 'Node.js', 'PostgreSQL', 'Prisma', 'Redis', 'Tailwind CSS'],
-    href: 'https://github.com/LucasdoCondo/rotina',
+    href: 'https://github.com/LucasdoCondo/ROTINA',
   },
   {
     title: 'Mídia Visual Studio',
