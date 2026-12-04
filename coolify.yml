@@ -1,0 +1,23 @@
+name: PORTIFOLIO
+description: Site pessoal e vitrine de projetos - Lucas do Condo
+
+services:
+  - name: portfolio-api
+    type: docker
+    dockerfile_path: ./Dockerfile
+    dockerfile_context: .
+    port: 3000
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+    restart_policy: unless-stopped
+    healthcheck:
+      path: /
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+    domains:
+      - app.lucasdocondodev.duckdns.org
